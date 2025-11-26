@@ -1,0 +1,5 @@
+git+https://github.com/About-to-break/toolbox.git
+
+sounddevice
+numpy
+pyfiglet
